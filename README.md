@@ -4,6 +4,8 @@ A [Cribl App (Preview)](https://docs.cribl.io/apps/) that monitors **Cribl Lake 
 
 ![App type](https://img.shields.io/badge/Cribl-App%20(Preview)-blue) ![Stack](https://img.shields.io/badge/React%2019-Vite%20%2B%20Recharts-informational)
 
+![Lake Credit Usage dashboard](docs/dashboard.png)
+
 ## What it shows
 
 - **Overview tiles** — total Lake storage, estimated credits/month, datasets with data, ingest into Lake for the selected range.
