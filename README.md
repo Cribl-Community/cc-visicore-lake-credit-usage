@@ -36,6 +36,26 @@ Declared API access is in [`config/policies.yml`](config/policies.yml) (read-onl
 
 The ingest query is a real Cribl Search job (can take a minute or two on a 30-day window). Results are **cached in the KV store for 30 minutes** and concurrent requests are deduplicated, so reloads don't burn Search compute. The **Refresh** button bypasses the cache.
 
+## Install
+
+Requires a Cribl.Cloud organization on Cribl 4.18.0 or later with the **Apps (Preview)** feature available, and Workspace Admin access.
+
+**From a GitHub Release (.tgz):**
+
+1. Download the packaged `.tgz` from the [latest release](https://github.com/Cribl-Community/cc-visicore-lake-credit-usage/releases/latest).
+2. In your workspace, go to **Apps → Add App** and upload the `.tgz`.
+
+**From Git:**
+
+Release tags carry a ready-to-serve Cribl pack layout (`static/` + `default/`), so you can point Cribl's Git import directly at this repo:
+
+- Repository: `https://github.com/Cribl-Community/cc-visicore-lake-credit-usage.git`
+- Ref: `latest` (rolling tag for the newest release), or a specific version tag like `v1.0.2`
+
+Do not import from `main` — the pack layout only exists on release tags.
+
+After installing, open the app and pick your lake and credit rate under **Settings**. The API paths the app requests are listed in [`config/policies.yml`](config/policies.yml); it calls no external domains.
+
 ## Development
 
 Prereqs: Node 18+, a Cribl.Cloud org with Workspace Admin access, and the app created via **Apps → Add App** (which pairs Live Preview with your local dev server).
