@@ -1,0 +1,19 @@
+# Product API access declaration. Declare Cribl product API paths your app needs to access.
+# At install time, admins see exactly which platform resources the app will use.
+
+policies:
+  # Lake datasets (per-dataset size metrics via ?includeMetrics=true)
+  - object: '/products/lake/lakes'
+    actions: ['GET']
+  - object: '/products/lake/lakes/*'
+    actions: ['GET']
+  # Worker groups + outputs, used to map cribl_lake destinations -> Lake datasets
+  - object: '/master/groups'
+    actions: ['GET']
+  - object: '/m/:gid/system/outputs'
+    actions: ['GET']
+  # Cribl Search jobs, used to read per-dataset ingest history from cribl_metrics
+  - object: '/m/:gid/search/jobs'
+    actions: ['GET', 'POST']
+  - object: '/m/:gid/search/jobs/*'
+    actions: ['GET']
