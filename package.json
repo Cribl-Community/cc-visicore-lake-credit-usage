@@ -1,5 +1,17 @@
 {
   "name": "cc-visicore-lake-usage-credits",
+  "author": "Andrew Hendrix - CriblPacks@VisiCoreTech.com",
+  "tags": {
+    "product": [
+      "lake",
+      "search",
+      "stream"
+    ]
+  },
+  "cribl": {
+    "type": "app",
+    "createAppScriptVersion": "0.3.0"
+  },
   "private": true,
   "version": "1.0.3",
   "type": "module",
@@ -27,17 +39,5 @@
   },
   "displayName": "Lake Credit Usage",
   "description": "Monitor Cribl Lake credit usage per dataset with storage, ingest, and estimated-credit trends over daily/weekly/monthly views.",
-  "author": "Andrew Hendrix - <CriblPacks@VisiCoreTech.com>",
-  "tags": {
-    "product": [
-      "lake",
-      "search",
-      "stream"
-    ]
-  },
-  "minLogStreamVersion": "4.18.0",
-  "cribl": {
-    "type": "app",
-    "createAppScriptVersion": "0.3.0"
-  }
+  "minLogStreamVersion": "4.18.0"
 }
