@@ -96,3 +96,7 @@ config/
 ## Disclaimer
 
 Credit figures are estimates derived from dataset size × configured rate. For billing decisions, use the FinOps Center in Cribl.Cloud.
+
+## License
+
+This app is licensed under the [Apache License 2.0](https://github.com/Cribl-Community/cc-visicore-lake-credit-usage/blob/main/LICENSE).

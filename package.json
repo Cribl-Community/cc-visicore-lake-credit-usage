@@ -1,6 +1,7 @@
 {
   "name": "cc-visicore-lake-credit-usage",
   "author": "Andrew Hendrix - CriblPacks@VisiCoreTech.com",
+  "license": "Apache-2.0",
   "tags": {
     "product": [
       "lake",
